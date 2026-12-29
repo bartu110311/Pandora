@@ -1,0 +1,12 @@
+MICROPLASTIC ANALYSIS REPORT
+============================
+[LOG_START]
+ID: UNIT_01
+TIMESTAMP: 2026-03-17 14:45:54
+TOTAL PARTICLES: 170
+FB_COUNT: 103 (Avg Conf: 0.85)
+FM_COUNT: 34 (Avg Conf: 0.89)
+OTHER: 33
+STATUS: CRITICAL
+[LOG_END]
+============================
